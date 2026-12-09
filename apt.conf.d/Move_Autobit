@@ -1,5 +1,15 @@
 Move-Autobit-Sections
 {
 "oldlibs";
-
+"php";
+"java";
+"javascript";
+"contrib/javascript";
+"ruby";
+"contrib/ruby";
+"gnome";
+"debug";
+"localization";
+"hamradio";
+"zope";
 };
