@@ -1,0 +1,6 @@
+APT::NeverAutoRemove 
+{
+"^efibootmgr$";
+"^ca-certificates$";
+"^psmisc$";
+}
