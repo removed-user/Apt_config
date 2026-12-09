@@ -1,0 +1,3 @@
+// Pre-configure all packages with debconf before they are installed.
+DPkg::Pre-Install-Pkgs {};
+DPkg::Pre-Install-Pkgs {"/usr/sbin/dpkg-preconfigure --apt --priority=low --frontend=readline || return 1";};
